@@ -106,9 +106,9 @@ cd d:\Assignment\Code\Project\Absensi
 2. Buka **HeidiSQL** atau **phpMyAdmin** dari Laragon.
 3. Jalankan file SQL berikut untuk membuat database dan tabel:
    ```
-   File: db_absensi_clean.sql
+   File: db_absensi.sql
    ```
-   > Cara import di HeidiSQL: `File → Load SQL file → pilih db_absensi_clean.sql → Execute`
+   > Cara import di HeidiSQL: `File → Load SQL file → pilih db_absensi.sql → Execute`
 
    > Cara import via phpMyAdmin: Klik tab **Import** → pilih file → klik **Go**
 
